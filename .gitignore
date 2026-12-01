@@ -1,0 +1,11 @@
+# Build output and payloads you should never commit
+*.intunewin
+out/
+output/
+# Do not commit vendor installers into the repo
+*.msi
+*.mst
+*.exe
+*.cer
+*.crt
+*.log
